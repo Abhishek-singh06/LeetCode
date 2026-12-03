@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0189-rotate-array](https://github.com/Abhishek-singh06/LeetCode/tree/master/0189-rotate-array) |
 | [0485-max-consecutive-ones](https://github.com/Abhishek-singh06/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0506-relative-ranks](https://github.com/Abhishek-singh06/LeetCode/tree/master/0506-relative-ranks) |
+| [0561-array-partition](https://github.com/Abhishek-singh06/LeetCode/tree/master/0561-array-partition) |
 | [0792-binary-search](https://github.com/Abhishek-singh06/LeetCode/tree/master/0792-binary-search) |
 | [0861-score-after-flipping-matrix](https://github.com/Abhishek-singh06/LeetCode/tree/master/0861-score-after-flipping-matrix) |
 | [1241-decompress-run-length-encoded-list](https://github.com/Abhishek-singh06/LeetCode/tree/master/1241-decompress-run-length-encoded-list) |
@@ -413,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! -
 ## Greedy
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/Abhishek-singh06/LeetCode/tree/master/0561-array-partition) |
 | [0763-partition-labels](https://github.com/Abhishek-singh06/LeetCode/tree/master/0763-partition-labels) |
 | [0861-score-after-flipping-matrix](https://github.com/Abhishek-singh06/LeetCode/tree/master/0861-score-after-flipping-matrix) |
 | [1448-maximum-69-number](https://github.com/Abhishek-singh06/LeetCode/tree/master/1448-maximum-69-number) |
@@ -434,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0169-majority-element](https://github.com/Abhishek-singh06/LeetCode/tree/master/0169-majority-element) |
 | [0451-sort-characters-by-frequency](https://github.com/Abhishek-singh06/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/Abhishek-singh06/LeetCode/tree/master/0506-relative-ranks) |
+| [0561-array-partition](https://github.com/Abhishek-singh06/LeetCode/tree/master/0561-array-partition) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Abhishek-singh06/LeetCode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Abhishek-singh06/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1683-maximum-number-of-coins-you-can-get](https://github.com/Abhishek-singh06/LeetCode/tree/master/1683-maximum-number-of-coins-you-can-get) |
@@ -583,4 +586,8 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [2427-number-of-common-factors](https://github.com/Abhishek-singh06/LeetCode/tree/master/2427-number-of-common-factors) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/Abhishek-singh06/LeetCode/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
