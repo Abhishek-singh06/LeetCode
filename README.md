@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0561-array-partition](https://github.com/Abhishek-singh06/LeetCode/tree/master/0561-array-partition) |
 | [0792-binary-search](https://github.com/Abhishek-singh06/LeetCode/tree/master/0792-binary-search) |
 | [0861-score-after-flipping-matrix](https://github.com/Abhishek-singh06/LeetCode/tree/master/0861-score-after-flipping-matrix) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/Abhishek-singh06/LeetCode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1241-decompress-run-length-encoded-list](https://github.com/Abhishek-singh06/LeetCode/tree/master/1241-decompress-run-length-encoded-list) |
 | [1242-matrix-block-sum](https://github.com/Abhishek-singh06/LeetCode/tree/master/1242-matrix-block-sum) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Abhishek-singh06/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -361,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0074-search-a-2d-matrix](https://github.com/Abhishek-singh06/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0633-sum-of-square-numbers](https://github.com/Abhishek-singh06/LeetCode/tree/master/0633-sum-of-square-numbers) |
 | [0792-binary-search](https://github.com/Abhishek-singh06/LeetCode/tree/master/0792-binary-search) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/Abhishek-singh06/LeetCode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Abhishek-singh06/LeetCode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Abhishek-singh06/LeetCode/tree/master/1552-magnetic-force-between-two-balls) |
 ## Backtracking
