@@ -374,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0022-generate-parentheses](https://github.com/Abhishek-singh06/LeetCode/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/Abhishek-singh06/LeetCode/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Abhishek-singh06/LeetCode/tree/master/0046-permutations) |
+| [0077-combinations](https://github.com/Abhishek-singh06/LeetCode/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/Abhishek-singh06/LeetCode/tree/master/0078-subsets) |
 | [0784-letter-case-permutation](https://github.com/Abhishek-singh06/LeetCode/tree/master/0784-letter-case-permutation) |
 | [1079-letter-tile-possibilities](https://github.com/Abhishek-singh06/LeetCode/tree/master/1079-letter-tile-possibilities) |
