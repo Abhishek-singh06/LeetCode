@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Abhishek-singh06/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Abhishek-singh06/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Abhishek-singh06/LeetCode/tree/master/0189-rotate-array) |
+| [0287-find-the-duplicate-number](https://github.com/Abhishek-singh06/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0485-max-consecutive-ones](https://github.com/Abhishek-singh06/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0506-relative-ranks](https://github.com/Abhishek-singh06/LeetCode/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/Abhishek-singh06/LeetCode/tree/master/0561-array-partition) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Abhishek-singh06/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Abhishek-singh06/LeetCode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Abhishek-singh06/LeetCode/tree/master/0202-happy-number) |
+| [0287-find-the-duplicate-number](https://github.com/Abhishek-singh06/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Abhishek-singh06/LeetCode/tree/master/0344-reverse-string) |
 | [0528-swapping-nodes-in-a-linked-list](https://github.com/Abhishek-singh06/LeetCode/tree/master/0528-swapping-nodes-in-a-linked-list) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Abhishek-singh06/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -264,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0078-subsets](https://github.com/Abhishek-singh06/LeetCode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Abhishek-singh06/LeetCode/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/Abhishek-singh06/LeetCode/tree/master/0231-power-of-two) |
+| [0287-find-the-duplicate-number](https://github.com/Abhishek-singh06/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/Abhishek-singh06/LeetCode/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/Abhishek-singh06/LeetCode/tree/master/0342-power-of-four) |
 | [0461-hamming-distance](https://github.com/Abhishek-singh06/LeetCode/tree/master/0461-hamming-distance) |
@@ -378,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0162-find-peak-element](https://github.com/Abhishek-singh06/LeetCode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Abhishek-singh06/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0278-first-bad-version](https://github.com/Abhishek-singh06/LeetCode/tree/master/0278-first-bad-version) |
+| [0287-find-the-duplicate-number](https://github.com/Abhishek-singh06/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0633-sum-of-square-numbers](https://github.com/Abhishek-singh06/LeetCode/tree/master/0633-sum-of-square-numbers) |
 | [0792-binary-search](https://github.com/Abhishek-singh06/LeetCode/tree/master/0792-binary-search) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Abhishek-singh06/LeetCode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -605,6 +609,7 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Abhishek-singh06/LeetCode/tree/master/0202-happy-number) |
+| [0287-find-the-duplicate-number](https://github.com/Abhishek-singh06/LeetCode/tree/master/0287-find-the-duplicate-number) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -625,4 +630,8 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Abhishek-singh06/LeetCode/tree/master/0278-first-bad-version) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Abhishek-singh06/LeetCode/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
