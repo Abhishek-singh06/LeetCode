@@ -377,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0074-search-a-2d-matrix](https://github.com/Abhishek-singh06/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0162-find-peak-element](https://github.com/Abhishek-singh06/LeetCode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Abhishek-singh06/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/Abhishek-singh06/LeetCode/tree/master/0278-first-bad-version) |
 | [0633-sum-of-square-numbers](https://github.com/Abhishek-singh06/LeetCode/tree/master/0633-sum-of-square-numbers) |
 | [0792-binary-search](https://github.com/Abhishek-singh06/LeetCode/tree/master/0792-binary-search) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Abhishek-singh06/LeetCode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -620,4 +621,8 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/Abhishek-singh06/LeetCode/tree/master/0561-array-partition) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Abhishek-singh06/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
