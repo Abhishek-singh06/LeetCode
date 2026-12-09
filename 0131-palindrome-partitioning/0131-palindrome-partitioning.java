@@ -33,7 +33,7 @@ class Solution {
     }
 
     boolean check(StringBuilder t) {
-        for (int i = 0; i < t.length(); i++) {
+        for (int i = 0; i < t.length()/2; i++) {
             if (t.charAt(i) != t.charAt(t.length() - 1 - i))
                 return false;
         }
