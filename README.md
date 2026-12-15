@@ -422,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0287-find-the-duplicate-number](https://github.com/Abhishek-singh06/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Abhishek-singh06/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/Abhishek-singh06/LeetCode/tree/master/0367-valid-perfect-square) |
+| [0374-guess-number-higher-or-lower](https://github.com/Abhishek-singh06/LeetCode/tree/master/0374-guess-number-higher-or-lower) |
 | [0633-sum-of-square-numbers](https://github.com/Abhishek-singh06/LeetCode/tree/master/0633-sum-of-square-numbers) |
 | [0792-binary-search](https://github.com/Abhishek-singh06/LeetCode/tree/master/0792-binary-search) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Abhishek-singh06/LeetCode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -696,6 +697,7 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Abhishek-singh06/LeetCode/tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/Abhishek-singh06/LeetCode/tree/master/0374-guess-number-higher-or-lower) |
 ## Pigeonhole Principle
 |  |
 | ------- |
